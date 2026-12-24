@@ -25,9 +25,35 @@ let myObj = {
 }
 
 const myFunction = function(){
-    console.log("Hello world");
+    // console.log("Hello world");
 }
 // console.log(typeof bigNumber);
-console.log(typeof outsideTemp);
+// console.log(typeof outsideTemp);
 
 // https://tc39.es/ecma262/#sec-typeof-operator
+
+
+// +++++++++++++++++++++++++++++++++++
+
+// Stack (Primitive), Heap (Non-Primitive)
+
+// Stack*******
+let mylaptopname = "asusv16"
+let anothername = "mylaptop"
+console.log(mylaptopname);
+console.log(anothername);
+
+//  heap**********
+let userOne = {
+    email : "mani@google.com",
+    upi:"user@ybl"
+}
+
+let userTwo =userOne
+userTwo.email = "user@google.com"
+console.log(userOne.email);
+console.log(userTwo.email);
+
+
+
+
